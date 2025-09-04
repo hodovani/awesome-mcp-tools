@@ -76,6 +76,21 @@ Copy the relevant configuration and adapt it according to your MCP client's conf
 - **Purpose**: Fast file search using Everything search engine
 - **Setup**: Requires Everything to be installed on Windows
 
+### Sequential Thinking
+- **Package**: `@modelcontextprotocol/server-sequential-thinking`
+- **Purpose**: Structured thinking and problem-solving with step-by-step reasoning
+- **Setup**: None required
+
+### Enhanced Git
+- **Package**: `@cyanheads/git-mcp-server`
+- **Purpose**: Advanced Git operations including worktree, cherry-pick, rebase, and comprehensive repository management
+- **Setup**: Requires Git to be installed
+
+### Perplexity Search
+- **Package**: `server-perplexity-ask`
+- **Purpose**: Search and ask questions using Perplexity AI
+- **Setup**: Requires Perplexity API key
+
 ## 🔄 Usage
 
 After adding these configurations to your MCP client, you can use natural language to interact with these tools:

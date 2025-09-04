@@ -95,14 +95,6 @@
       ],
       "description": "Execute shell commands safely"
     },
-    "sequential-thinking": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-sequential-thinking"
-      ],
-      "description": "Implements a thinking step before tool use"
-    },
     "sentry": {
       "command": "npx",
       "args": [
@@ -126,6 +118,25 @@
         "EVERART_API_TOKEN": "YOUR_TOKEN"
       },
       "description": "EverArt AI image generation - requires API token"
+    },
+    "enhanced-git": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cyanheads/git-mcp-server"
+      ],
+      "description": "Enhanced Git operations with advanced features like worktree, cherry-pick, rebase"
+    },
+    "perplexity": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "server-perplexity-ask"
+      ],
+      "env": {
+        "PERPLEXITY_API_KEY": "YOUR_API_KEY"
+      },
+      "description": "Search and ask questions using Perplexity AI - requires API key"
     }
   }
 }
